@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prajwal Butte - Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav id="navbar">
+        <div class="logo">Portfolio</div>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+
+    <section class="hero fade-in" id="home">
+        <div class="hero-left">
+            <h3>Hello I'm</h3>
+            <h1><span>Prajwal Butte</span></h1>
+            <p>Full Stack Web Developer | Data Science Enthusiast</p>
+            <p>I love creating web applications with clean design and strong functionality. My next goal is to grow in
+                the field of Data Science.</p>
+
+            <div class="btn-container">
+                <button class="btn btn-primary"
+                    onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})">Contact
+                    Me</button>
+                <button class="btn btn-secondary" id="resumebtn">Download Resume</button>
+            </div>
+
+            <div class="social-links">
+                <a href="https://www.linkedin.com/in/prajwal-butte/"><i class="fab fa-linkedin"></i></a>
+                <a href="https://github.com/prajwalbutte"><i class="fab fa-github"></i></a>
+                <a href="https://x.com/prajwal_butte_"><i class="fab fa-twitter"></i></a>
+                <a href="https://www.instagram.com/prajwalbutte_20?igsh=MTVuZTJvNjh2MWwwdQ=="><i
+                        class="fa-brands fa-instagram"></i></a>
+            </div>
+        </div>
+
+        <div class="hero-right">
+            <div class="image-container">
+                <div class="image-box">
+                    <img src="Homepageimg.JPG" alt="Prajwal Butte">
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="about fade-in" id="about">
+        <h2 class="section-title">About Me</h2>
+        <p class="section-subtitle">Get to know more about my journey and skills</p>
+
+        <div class="about-content">
+            <div class="about-image">
+                <div class="about-img-box">
+                    <img src="aboutme.jpeg" alt="About">
+                </div>
+            </div>
+
+            <div class="about-text">
+                <h3>Full Stack Developer & Data Science Enthusiast</h3>
+                <p>
+                    I'm a passionate Computer Engineering student with a keen interest in building innovative web
+                    applications and exploring the fascinating world of Data Science.
+                </p>
+                <p>
+                    With a strong foundation in full-stack development, I create responsive, user-friendly websites that
+                    solve real-world problems. I'm constantly learning new technologies and pushing my boundaries to
+                    become a better developer.
+                </p>
+
+                <div class="highlights">
+                    <div class="highlight-card">
+                        <i class="fas fa-code"></i>
+                        <h4>Web Development</h4>
+                        <p>Building modern, responsive websites with clean code</p>
+                    </div>
+                    <div class="highlight-card">
+                        <i class="fas fa-lightbulb"></i>
+                        <h4>Data Structures And Algorithms</h4>
+                        <p>Writing efficient, optimized logic using strong fundamentals of data structures and
+                            algorithmic thinking.</p>
+                    </div>
+                    <div class="highlight-card">
+                        <i class="fas fa-database"></i>
+                        <h4>Data Science</h4>
+                        <p>Analyzing data to derive meaningful insights</p>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="projects fade-in" id="projects">
+        <h2 class="section-title">My Projects</h2>
+        <p class="section-subtitle">Check out what I'm working on</p>
+
+        <div class="coming-soon-box">
+            <i class="fas fa-rocket"></i>
+            <h3>Coming Soon</h3>
+            <p>I'm currently working on some exciting projects. Stay tuned for updates!</p>
+        </div>
+    </section>
+
+
+    <section class="skills fade-in" id="skills">
+        <h2 class="section-title">My Skills</h2>
+        <p class="section-subtitle">Technologies and tools I work with</p>
+
+        <div class="skills-container">
+
+            <div class="skill-category">
+                <h3 class="category-title">Frontend Development</h3>
+                <div class="skill-grid">
+                    <div class="skill-card">
+                        <i class="fab fa-html5"></i>
+                        <h4>HTML</h4>
+                    </div>
+                    <div class="skill-card">
+                        <i class="fab fa-css3-alt"></i>
+                        <h4>CSS</h4>
+                    </div>
+                    <div class="skill-card">
+                        <i class="fab fa-js"></i>
+                        <h4>JavaScript</h4>
+                    </div>
+                    <div class="skill-card">
+                        <i class="fas fa-sitemap"></i>
+                        <h4>DOM</h4>
+                    </div>
+                    <div class="skill-card">
+                        <i class="fab fa-react"></i>
+                        <h4>React</h4>
+                    </div>
+                </div>
+            </div>
+
+            <div class="skill-category">
+                <h3 class="category-title">Backend Development</h3>
+                <div class="skill-grid">
+                    <div class="skill-card">
+                        <i class="fab fa-node-js"></i>
+                        <h4>Node.js</h4>
+                    </div>
+                    <div class="skill-card">
+                        <i class="fas fa-server"></i>
+                        <h4>Express.js</h4>
+                    </div>
+                    <div class="skill-card">
+                        <i class="fas fa-database"></i>
+                        <h4>MongoDB</h4>
+                    </div>
+                     <div class="skill-card">
+                        <i class="fas fa-database"></i>
+                        <h4>SQL</h4>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="skill-category">
+                <h3 class="category-title">Tools & Version Control</h3>
+                <div class="skill-grid">
+                    <div class="skill-card">
+                        <i class="fab fa-git-alt"></i>
+                        <h4>Git</h4>
+                    </div>
+                    <div class="skill-card">
+                        <i class="fab fa-github"></i>
+                        <h4>GitHub</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="contact fade-in" id="contact">
+        <h2 class="section-title">Get In Touch</h2>
+        <p class="section-subtitle">Feel free to reach out to me</p>
+
+        <div class="contact-container">
+            <div class="contact-info">
+                <div>
+                    <h3>Let's Connect!</h3>
+                    <p>I'm always open to discussing new projects, creative ideas, or opportunities to be part of your
+                        vision.</p>
+                </div>
+
+                <div class="info-item">
+                    <i class="fas fa-envelope"></i>
+                    <div class="info-details">
+                        <h4>Email</h4>
+                        <p>prajwaldbutte@gmail.com</p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <i class="fas fa-phone"></i>
+                    <div class="info-details">
+                        <h4>Phone</h4>
+                        <p>+919370259532</p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div class="info-details">
+                        <h4>Location</h4>
+                        <p>Pune, Maharashtra, India</p>
+                    </div>
+                </div>
+                <h3>Follow me</h3>
+                <div class="social-links">
+                    <a href="https://www.linkedin.com/in/prajwal-butte/"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://github.com/prajwalbutte"><i class="fab fa-github"></i></a>
+                    <a href="https://x.com/prajwal_butte_"><i class="fab fa-twitter"></i></a>
+                    <a href="https://www.instagram.com/prajwalbutte_20?igsh=MTVuZTJvNjh2MWwwdQ=="><i
+                            class="fa-brands fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="contact-form">
+                <form>
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" placeholder="Enter your name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" placeholder="Enter your email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" placeholder="Subject">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" placeholder="Write your message..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Prajwal Butte</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
